@@ -6,16 +6,34 @@
     ],
     "packageRules": [
         {
+            "matchDatasources": [
+                "nuget"
+            ],
             "matchPackageNames": [
                 "/^System.CommandLine/"
             ],
             "groupName": "System.CommandLine"
         },
         {
+            "matchDatasources": [
+                "nuget"
+            ],
             "matchPackageNames": [
                 "/^Reactive(UI|Marbles)/"
             ],
             "groupName": "ReactiveUI"
+        },
+        {
+            "matchDatasources": [
+                "nuget"
+            ],
+            "matchPackageNames": [
+                "TUnit",
+                "TUnit.*"
+            ],
+            "schedule": [
+                "* 0-3 * * 1"
+            ]
         }
     ]
 }
